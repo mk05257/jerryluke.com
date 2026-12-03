@@ -301,6 +301,25 @@
       .hero-content {
         max-width: 46rem;
       }
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1fr 1.05fr;
+        gap: clamp(28px, 4vw, 56px);
+        align-items: center;
+      }
+      .hero-media video {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 16px;
+        border: 1px solid var(--cream);
+        background: var(--cream-soft);
+      }
+      @media (max-width: 860px) {
+        .hero-grid {
+          grid-template-columns: 1fr;
+        }
+      }
       .hero h1 {
         font-family: "Roboto Slab", Georgia, serif;
         font-weight: 700;
@@ -827,12 +846,29 @@
       <!-- ============ 1. HERO ============ -->
       <section class="hero" aria-labelledby="hero-heading">
         <div class="wrap">
-          <div class="hero-content">
-            <h1 id="hero-heading">Paperwork Inbox</h1>
-            <p class="hook">We catch the invoice you'd have paid twice.</p>
-            <p class="lede">Supplier invoices, receipts and work orders in — one clean spreadsheet back, every Friday.</p>
-            <div class="hero-actions">
-              <a class="btn btn-solid" href="tel:+14378938821">Call (437) 893-8821</a>
+          <div class="hero-grid">
+            <div class="hero-content">
+              <h1 id="hero-heading">Paperwork Inbox</h1>
+              <p class="hook">We catch the invoice you'd have paid twice.</p>
+              <p class="lede">Supplier invoices, receipts and work orders in — one clean spreadsheet back, every Friday.</p>
+              <div class="hero-actions">
+                <a class="btn btn-solid" href="tel:+14378938821">Call (437) 893-8821</a>
+              </div>
+            </div>
+            <div class="hero-media">
+              <video autoplay muted loop playsinline preload="auto" poster="assets/paperwork-hero-poster.webp" aria-label="Animated explainer: paperwork comes in, every document is checked, and one clean spreadsheet comes back every Friday">
+                <source src="assets/paperwork-hero.mp4" type="video/mp4" />
+              </video>
+              <script>
+                if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+                  var heroVideo = document.querySelector(".hero-media video");
+                  if (heroVideo) {
+                    heroVideo.removeAttribute("autoplay");
+                    heroVideo.pause();
+                    heroVideo.setAttribute("controls", "");
+                  }
+                }
+              </script>
             </div>
           </div>
         </div>
