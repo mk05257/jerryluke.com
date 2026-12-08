@@ -820,6 +820,30 @@
         color: var(--cream);
         text-decoration: underline;
       }
+      .site-footer .socials {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 22px;
+        margin: 14px 0 2px;
+      }
+      .site-footer .socials a {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        color: var(--cream);
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: 600;
+      }
+      .site-footer .socials a:hover {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      .site-footer .socials svg {
+        width: 20px;
+        height: 20px;
+        flex: none;
+      }
 
       @media (forced-colors: active) {
         .btn, .pkg, .catch-card, .pipeline-frame, .pricing-terms, .menu-button, .site-menu {
@@ -1269,6 +1293,10 @@
         <img class="flogo" src="assets/logo-primary-cream.svg" alt="Jerry Luke — Virtual Front Desk" width="373" height="198" loading="lazy" />
         <p>Jerry Luke — Virtual Front Desk Services for small businesses.</p>
         <p><a href="tel:+14378938821">(437) 893-8821</a> &nbsp;·&nbsp; <a href="mailto:hello@jerryluke.com">hello@jerryluke.com</a> &nbsp;·&nbsp; <a href="https://jerryluke.com">jerryluke.com</a></p>
+        <div class="socials">
+          <a href="https://www.facebook.com/profile.php?id=61597559870213" target="_blank" rel="noopener" aria-label="Jerry Luke on Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13.5 21.9v-7.2h2.42l.36-2.8H13.5V10.1c0-.81.23-1.36 1.4-1.36h1.5V6.24c-.26-.03-1.15-.11-2.19-.11-2.17 0-3.65 1.32-3.65 3.75v2.02H8.13v2.8h2.43v7.2a10 10 0 0 0 2.94 0z"/></svg> Facebook</a>
+          <a href="https://www.instagram.com/jerryluke53/" target="_blank" rel="noopener" aria-label="Jerry Luke on Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.6" fill="currentColor" stroke="none"/></svg> Instagram</a>
+        </div>
         <div class="fine">
           <span>&copy; Jerry Luke</span>
           <nav class="footer-nav" aria-label="Footer">
